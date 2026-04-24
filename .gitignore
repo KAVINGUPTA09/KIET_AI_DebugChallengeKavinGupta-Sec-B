@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model files (IMPORTANT)
+model_artifacts/
+
+# NLTK downloads (optional)
+nltk_data/
+
+# VS Code
+.vscode/
